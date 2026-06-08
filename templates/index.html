@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI CHATBOT</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <div class="chat-container">
+      <!-- Header with Bot Profile -->
+      <div class="chat-header-ecommerce">
+        <div class="header-top">
+          <div class="bot-profile">
+            <div class="bot-avatar">🤖</div>
+            <div class="bot-info">
+              <h1 class="bot-name">AI CHATBOT</h1>
+              <p class="bot-tagline">You can ask me anything</p>
+            </div>
+          </div>
+          <div class="header-actions">
+            <button class="header-btn more-btn" title="More options">⋯</button>
+            <button class="header-btn close-btn" title="Close">−</button>
+          </div>
+        </div>
+
+        <!-- Quick Action Pills -->
+        <div class="quick-actions">
+          <button class="action-btn">Special Offers</button>
+          <button class="action-btn">Summer Outfits</button>
+          <button class="action-btn">Buy a Giftcard</button>
+          <button class="action-btn">New Collection</button>
+        </div>
+      </div>
+
+      <!-- Messages Container -->
+      <div class="messages-container" id="chat-messages">
+        <!-- Messages will be appended here -->
+      </div>
+
+      <!-- Input Area -->
+      <div class="input-footer">
+        <form class="input-form" id="chat-form">
+          <div class="input-wrapper">
+            <input
+              type="text"
+              id="message-input"
+              class="chat-input"
+              placeholder="Type and press [enter]"
+              autocomplete="off"
+            />
+            <div class="input-icons">
+              <button type="button" class="icon-btn emoji-btn" title="Emoji">😊</button>
+              <button type="button" class="icon-btn attach-btn" title="Attachment">📎</button>
+              <button type="submit" class="icon-btn send-btn" title="Send">▶</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="/static/chat.js"></script>
+  </body>
+</html>
